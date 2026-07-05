@@ -70,7 +70,7 @@ Both versions use `Vec`s, which store elements contiguously in memory. However, 
 
 ### Run the main program
 ```bash
-echo "7" | cargo run
+cargo run
 ```
 
 ### Run the benchmark
@@ -81,6 +81,4 @@ cargo run --release --bin bench
 ### Run tests
 ```bash
 cargo test
-```
-
 ```
